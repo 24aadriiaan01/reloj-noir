@@ -1,0 +1,280 @@
+<!-- product.html -->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Linea Noir — Reloj Automático de Acero | Tienda Demo</title>
+    <meta
+      name="description"
+      content="Linea Noir — Reloj automático de acero inoxidable, diseño minimalista, 5 ATM, movimiento Miyota. Elegancia y precisión en tu muñeca."
+    />
+    <meta
+      property="og:title"
+      content="Linea Noir — Reloj Automático de Acero"
+    />
+    <meta
+      property="og:description"
+      content="Reloj automático minimalista con cristal de zafiro, 5 ATM y correa intercambiable. Envío en 24h."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-grid">
+        <a href="#" class="brand" aria-label="Inicio · Tienda Demo"
+          >Tienda Demo</a
+        >
+        <nav class="nav" aria-label="Navegación principal">
+          <ul>
+            <li><a href="#">Productos</a></li>
+            <li><a href="#">Colección</a></li>
+            <li><a href="#">Sobre Nosotros</a></li>
+          </ul>
+        </nav>
+        <div class="actions">
+          <button class="icon-btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M21 21l-4.35-4.35"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <a href="#" class="cart" aria-label="Carrito de compras"
+            >Carrito
+            <span id="cartCount" class="cart-count" aria-hidden="true"
+              >0</span
+            ></a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="container product-page" id="main">
+      <section class="product-grid">
+        <!-- IMAGEN / GALERÍA SIMPLE -->
+        <aside
+          class="product-media"
+          aria-label="Galería de imágenes del producto"
+        >
+          <div class="main-image">
+            <img
+              loading="lazy"
+              src="imgs/imagen-principal.png"
+              alt="Reloj Linea Noir — esfera negra y correa de acero"
+            />
+          </div>
+
+          <div class="thumbs" role="list">
+            <button
+              class="thumb"
+              data-src="imgs/imagen-secundaria.png"
+            >
+              <img
+                loading="lazy"
+                src="imgs/imagen-secundaria.png"
+                alt="Imagen 2"
+              />
+            </button>
+
+            <button
+              class="thumb"
+              data-src="imgs/imagen-terciaria.png"
+            >
+              <img
+                loading="lazy"
+                src="imgs/imagen-terciaria.png"
+                alt="Imagen 3"
+              />
+            </button>
+
+            <button
+              class="thumb"
+              data-src="imgs/imagen-sobrante.png"
+            >
+              <img
+                loading="lazy"
+                src="imgs/imagen-sobrante.png"
+                alt="Imagen 4"
+              />
+            </button>
+          </div>
+        </aside>
+
+        <!-- DATOS DEL PRODUCTO -->
+        <article class="product-info" aria-labelledby="product-title">
+          <p class="category">Relojes · Colección Linea Noir</p>
+          <h1 id="product-title">Linea Noir — Reloj Automático de Acero</h1>
+
+          <div class="price-row">
+            <div class="price">
+              <span class="price-current">€249</span>
+              <span class="price-old">€329</span>
+            </div>
+            <div class="badge">Envío 24h</div>
+          </div>
+
+          <p class="lead">
+            Minimalismo contemporáneo con movimiento japonés automático. Cristal
+            de zafiro, caja de 40 mm y correa intercambiable de acero.
+          </p>
+
+          <div class="buy-panel" role="region" aria-label="Comprar reloj">
+            <div class="qty">
+              <label for="qty" class="sr-only">Cantidad</label>
+              <input
+                id="qty"
+                type="number"
+                min="1"
+                value="1"
+                aria-label="Cantidad"
+              />
+            </div>
+            <button id="addToCart" class="btn btn-primary">
+              Añadir al carrito
+            </button>
+            <button id="buyNow" class="btn btn-outline">Comprar ahora</button>
+          </div>
+
+          <section class="features" aria-labelledby="features-title">
+            <h2 id="features-title">Características</h2>
+            <ul>
+              <li><strong>Movimiento:</strong> Miyota automático (3 manos)</li>
+              <li><strong>Caja:</strong> Acero inoxidable 316L — 40 mm</li>
+              <li>
+                <strong>Cristal:</strong> Zafiro con tratamiento antirreflejos
+              </li>
+              <li><strong>Resistencia:</strong> 5 ATM (uso diario y lluvia)</li>
+              <li>
+                <strong>Correa:</strong> Acero intercambiable + opciones cuero
+              </li>
+            </ul>
+          </section>
+
+          <section class="description" aria-labelledby="desc-title">
+            <h2 id="desc-title">Descripción detallada</h2>
+            <p>
+              Linea Noir nace de la unión entre funcionalidad y estética
+              sobria. Diseñado para quienes buscan un reloj que acompañe tanto
+              un traje como un look casual. El movimiento automático garantiza
+              una experiencia mecánica sin pilas, mientras que el cristal de
+              zafiro asegura durabilidad y claridad en la lectura.
+            </p>
+            <p>Incluye estuche premium, manual y 2 años de garantía oficial.</p>
+          </section>
+
+          <section class="reviews" aria-labelledby="reviews-title">
+            <h2 id="reviews-title">Opiniones de clientes</h2>
+            <div class="review-list">
+              <blockquote class="review">
+                <p>
+                  “Sólido, elegante y cómodo. Me sorprendió la calidad del
+                  acabado y la precisión del mecanismo.”
+                </p>
+                <cite>— Javier P., Madrid</cite>
+              </blockquote>
+
+              <blockquote class="review">
+                <p>
+                  “El cristal de zafiro hace una diferencia enorme. Lo uso casi
+                  a diario y sigue como nuevo.”
+                </p>
+                <cite>— Ana L., Barcelona</cite>
+              </blockquote>
+
+              <blockquote class="review">
+                <p>
+                  “Buena relación calidad-precio. El envío fue rápido y la
+                  presentación en su estuche es de verdad premium.”
+                </p>
+                <cite>— Miguel R., Sevilla</cite>
+              </blockquote>
+            </div>
+          </section>
+        </article>
+      </section>
+
+      <!-- RELATED -->
+      <aside class="related-section" aria-labelledby="related-title">
+        <h3 id="related-title">Productos relacionados</h3>
+        <div class="related-grid">
+          <article class="related-card">
+            <img
+              loading="lazy"
+              src="imgs/correa-marron.png"
+              alt="Correa cuero"
+            />
+            <h4>Correa de cuero — Marrón</h4>
+            <p class="r-price">€39</p>
+            <a href="#" class="link-text">Ver producto</a>
+          </article>
+
+          <article class="related-card">
+            <img
+              loading="lazy"
+              src="imgs/reloj-sport.png"
+              alt="Reloj sport"
+            />
+            <h4>Linea Sport — Edición ligera</h4>
+            <p class="r-price">€219</p>
+            <a href="#" class="link-text">Ver producto</a>
+          </article>
+
+          <article class="related-card">
+            <img
+              loading="lazy"
+              src="imgs/estuche-premium.png"
+              alt="Estuche premium"
+            />
+            <h4>Estuche premium</h4>
+            <p class="r-price">€29</p>
+            <a href="#" class="link-text">Ver producto</a>
+          </article>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© 2025 Tienda Demo. Envío y devoluciones disponibles.</div>
+        <nav aria-label="Enlaces legales">
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      // Galería: cambiar imagen principal al click en thumbs
+      document.querySelectorAll(".thumb").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const src = btn.dataset.src;
+          document.querySelector(".main-image img").src = src;
+        });
+      });
+
+      // "Añadir al carrito" simulado
+      const cartCount = document.getElementById("cartCount");
+      const addToCart = document.getElementById("addToCart");
+      addToCart.addEventListener("click", () => {
+        const qty = Number(document.getElementById("qty").value) || 1;
+        const current = Number(cartCount.textContent) || 0;
+        cartCount.textContent = current + qty;
+        addToCart.classList.add("added");
+        addToCart.innerText = "Añadido ✓";
+        setTimeout(() => {
+          addToCart.classList.remove("added");
+          addToCart.innerText = "Añadir al carrito";
+        }, 1500);
+      });
+    </script>
+  </body>
+</html>
